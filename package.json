@@ -1,7 +1,7 @@
 {
   "name": "jotify-email-workers",
   "engines": {
-    "node": ">=24.22.1"
+    "node": ">=26.14.0"
   },
   "version": "1.0.0",
   "private": true,
@@ -14,25 +14,31 @@
     "cf-typegen": "wrangler types"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261021.1",
-    "@tailwindcss/vite": "^4.3.1",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.2",
-    "concurrently": "^10.0.3",
-    "drizzle-kit": "^0.31.10",
-    "tailwindcss": "^4.3.1",
-    "typescript": "^5.8.3",
-    "vite": "^8.0.16",
-    "wrangler": "^4.151.3"
+    "@cloudflare/workers-types": "^5.20261202.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^10.1.0",
+    "drizzle-kit": "^0.31.11",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "wrangler": "^4.170.0"
   },
   "dependencies": {
-    "better-auth": "^1.6.20",
-    "drizzle-orm": "^0.45.2",
-    "hono": "^4.12.26",
-    "lucide-react": "^1.21.0",
-    "postal-mime": "^2.7.4",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7"
+    "better-auth": "^1.7.29",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.23",
+    "lucide-react": "^1.87.0",
+    "postal-mime": "^4.2.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "overrides": {
+    "ws": "8.23.1",
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.25.12"
+    }
   }
 }
