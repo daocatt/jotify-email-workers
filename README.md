@@ -118,9 +118,8 @@ graph TD
    > 会报 `Authentication error [code: 10000]`。
 
    **工具链**：Node **26.14.0+**（`engines.node` + `.nvmrc`）、wrangler **4.170.0**、
-   `@cloudflare/workers-types` **5.20261202.1**、`compatibility_date` **2026-10-19**
-   （wrangler 内置 workerd `1.20261129.1`，`compatibility_date` 可上调至 **2026-11-29**；
-   当前仍保持 `2026-10-19` 以避免运行时行为变化。`wrangler.json` 不入库，
+   `@cloudflare/workers-types` **5.20261202.1**、`compatibility_date` **2026-11-29**
+   （wrangler 内置 workerd `1.20261129.1` 能接受的最新日期；`wrangler.json` 不入库，
    改的时候记得同步 `wrangler.json.example`）。
 
 3. **域名绑定与邮件路由**：
