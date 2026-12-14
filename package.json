@@ -23,7 +23,7 @@
     "drizzle-kit": "^0.31.11",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "wrangler": "^4.170.0"
   },
   "dependencies": {
