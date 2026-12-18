@@ -117,7 +117,7 @@ graph TD
    > `HOME=~/.wrangler-a npx wrangler ...`，否则默认 `~/.wrangler` 里的另一个账号
    > 会报 `Authentication error [code: 10000]`。
 
-   **工具链**：Node **26.14.0+**（`engines.node` + `.nvmrc`）、wrangler **4.170.0**、
+   **工具链**：Node **26.15.1+**（`engines.node` + `.nvmrc`）、wrangler **4.170.0**、
    `@cloudflare/workers-types` **5.20261202.1**、`compatibility_date` **2026-11-29**
    （wrangler 内置 workerd `1.20261129.1` 能接受的最新日期；`wrangler.json` 不入库，
    改的时候记得同步 `wrangler.json.example`）。
